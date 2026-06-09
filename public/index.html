@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LunaTower</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+
+<div class="topbar d-flex justify-content-between align-items-center">
+
+    <div>
+        <h2>🏢 AntonioPower — Panel de Monitoreo</h2>
+
+        <small>
+            Sistema de Gestión de Administracion de Edificio
+        </small>
+    </div>
+
+    <button class="btn btn-success">
+        Sincronizar Datos
+    </button>
+
+</div>
+
+<!-- ALERTA -->
+
+<div class="barra-alerta">
+    📅 Próximo período de pago: 15 al 25 de Junio
+</div>
+
+<!-- CONTENIDO -->
+
+<div class="container-fluid mt-4">
+
+<div class="row">
+
+<!-- IZQUIERDA -->
+
+<div class="col-lg-7">
+
+<div class="card-panel">
+
+<h4 class="mb-4">
+📋 Vista de Departamentos
+</h4>
+
+<div id="contenedorPisos"></div>
+
+</div>
+
+</div>
+
+<!-- DERECHA -->
+
+<div class="col-lg-5">
+
+<div class="panel-derecho">
+
+<h3>
+🔎 Estado de Cuenta
+</h3>
+
+<h1 id="tituloDepto">
+Depto ---
+</h1>
+
+</div>
+
+<div class="card-panel">
+
+<div class="qr-box mb-4">
+
+<img
+src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=PAGO"
+>
+
+<p class="mt-2">
+Escanee aquí para pagar
+</p>
+
+</div>
+
+<div class="detalle">
+
+<h5>INQUILINO / PROPIETARIO</h5>
+
+<h3 id="nombreInquilino">
+---
+</h3>
+
+<p id="telefono">
+---
+</p>
+
+</div>
+
+<hr>
+
+<div class="detalle">
+
+<h5>DESGLOSE</h5>
+
+<p>
+Alquiler:
+<strong id="alquiler">
+0 Bs.
+</strong>
+</p>
+
+<p>
+Mantenimiento:
+<strong id="mantenimiento">
+0 Bs.
+</strong>
+</p>
+
+<p>
+Limpieza:
+<strong id="limpieza">
+0 Bs.
+</strong>
+</p>
+
+</div>
+
+<div class="total-box text-center mt-4">
+
+<span id="total">
+0 Bs.
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

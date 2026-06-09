@@ -1,0 +1,124 @@
+body{
+    background:#f4f6f9;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+
+.topbar{
+    background:linear-gradient(90deg,#0f172a,#14532d);
+    color:white;
+    padding:20px;
+}
+
+.topbar h2{
+    margin:0;
+    font-weight:bold;
+}
+
+.topbar small{
+    opacity:0.8;
+}
+
+/* ALERTA */
+
+.barra-alerta{
+    background:#d4a017;
+    color:#1f2937;
+    padding:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* TARJETAS */
+
+.card-panel{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* PISOS */
+
+.piso{
+    margin-bottom:18px;
+}
+
+.fila-deptos{
+    display:flex;
+    gap:10px;
+}
+
+/* BOTONES */
+
+.btn-depto{
+    width:130px;
+    height:55px;
+    border:none;
+    border-radius:12px;
+    color:white;
+    font-weight:bold;
+    font-size:18px;
+    transition:0.2s;
+}
+
+.btn-depto:hover{
+    transform:scale(1.04);
+}
+
+/* COLORES */
+
+.verde{
+    background:#16a34a;
+}
+
+.rojo{
+    background:#dc2626;
+}
+
+.amarillo{
+    background:#eab308;
+    color:black;
+}
+
+/* PANEL DERECHO */
+
+.panel-derecho{
+    background:linear-gradient(180deg,#111827,#14532d);
+    color:white;
+    border-radius:20px 20px 0 0;
+    padding:20px;
+}
+
+.qr-box{
+    background:#f3f4f6;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+}
+
+.qr-box img{
+    width:200px;
+}
+
+/* DETALLES */
+
+.detalle{
+    margin-top:20px;
+}
+
+.detalle h5{
+    color:#6b7280;
+    font-size:14px;
+    text-transform:uppercase;
+}
+
+.total-box{
+    background:#f3f4f6;
+    border-radius:12px;
+    padding:15px;
+    font-size:28px;
+    font-weight:bold;
+    color:#dc2626;
+}
